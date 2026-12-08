@@ -1,0 +1,3 @@
+dS/dt = 0
+dP/dt = -P*d_P
+dR/dt = -P*R*k_inh + R*r_R

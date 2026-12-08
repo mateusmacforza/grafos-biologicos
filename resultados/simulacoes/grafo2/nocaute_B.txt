@@ -1,0 +1,2 @@
+dA/dt = A*r_A
+dB/dt = 0

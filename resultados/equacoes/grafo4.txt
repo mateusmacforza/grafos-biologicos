@@ -1,0 +1,4 @@
+dV/dt = I*p_V - V*c_V
+dI/dt = -I*T*k_kill + V*beta
+dT/dt = C*T*r_T + C*k_T - T*d_T
+dC/dt = -C*d_C + I*k_C

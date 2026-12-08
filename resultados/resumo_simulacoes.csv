@@ -1,0 +1,45 @@
+grafo,cenario,populacao,inicial,final,maximo,minimo,tempo_pico,inclinacao_final,tendencia
+grafo1,nocaute_A,A,0,0,0,0,0,0,Zerada
+grafo1,nocaute_A,B,0,0,0,0,0,0,Zerada
+grafo1,nocaute_B,A,100,2.0613257e-07,100,2.0613257e-07,0,-1.2243432e-07,Proxima de zero
+grafo1,nocaute_B,B,0,0,0,0,0,0,Zerada
+grafo1,normal,A,100,2.0611561e-07,100,2.0611561e-07,0,-1.2243594e-07,Proxima de zero
+grafo1,normal,B,0,0.0090795739,49.999503,0,6.9,-0.0015268896,Proxima de zero
+grafo2,nocaute_A,A,0,0,0,0,0,0,Zerada
+grafo2,nocaute_A,B,5,0.00022699968,5,0.00022699968,0,-7.5974567e-05,Proxima de zero
+grafo2,nocaute_B,A,10,4.8516522e+09,4.8516522e+09,10,50,8.0376227e+08,Crescente
+grafo2,nocaute_B,B,0,0,0,0,0,0,Zerada
+grafo2,normal,A,10,39.893127,65.181561,10,8.7,0.10147044,Crescente
+grafo2,normal,B,5,39.745255,49.911056,5,12.7,-0.022384742,Decrescente
+grafo3,nocaute_P,S,10,2.1962296e-11,14.715032,-1.4652951e-10,6.9,3.4034045e-12,Proxima de zero
+grafo3,nocaute_P,P,0,0,0,0,0,0,Zerada
+grafo3,nocaute_P,R,5,742.0658,742.0658,5,50,58.445309,Crescente
+grafo3,nocaute_R,S,10,220264.66,220264.66,10,50,27668.097,Crescente
+grafo3,nocaute_R,P,5,0.00022699966,5,0.00022699966,0,-7.5974569e-05,Proxima de zero
+grafo3,nocaute_R,R,0,0,0,0,0,0,Zerada
+grafo3,nocaute_S,S,0,0,0,0,0,0,Zerada
+grafo3,nocaute_S,P,5,0.00022699969,5,0.00022699969,0,-7.5974567e-05,Proxima de zero
+grafo3,nocaute_S,R,5,577.92798,577.92798,5,50,45.516409,Crescente
+grafo3,normal,S,10,10228.875,10228.875,10,50,1281.1187,Crescente
+grafo3,normal,P,5,30.001822,30.187724,5,44.3,-0.038105298,Decrescente
+grafo3,normal,R,5,0.029139346,6.7574253,0.029139346,9.5,-0.0098243226,Decrescente
+grafo4,nocaute_C,V,10,408303.43,408303.43,7.1020879,50,55938.96,Crescente
+grafo4,nocaute_C,I,1,519271.34,519271.34,1,50,71142.015,Crescente
+grafo4,nocaute_C,T,1,4.539993e-05,1,4.539993e-05,0,-1.5194914e-05,Proxima de zero
+grafo4,nocaute_C,C,0,0,0,0,0,0,Zerada
+grafo4,nocaute_I,V,10,2.0612903e-08,10,2.0612903e-08,0,-2.4242097e-08,Proxima de zero
+grafo4,nocaute_I,I,0,0,0,0,0,0,Zerada
+grafo4,nocaute_I,T,1,4.5399963e-05,1,4.5399963e-05,0,-1.519491e-05,Proxima de zero
+grafo4,nocaute_I,C,0,0,0,0,0,0,Zerada
+grafo4,nocaute_T,V,10,434586.26,434586.26,7.1403449,50,59539.992,Crescente
+grafo4,nocaute_T,I,1,552698.02,552698.02,1,50,75721.758,Crescente
+grafo4,nocaute_T,T,0,0,0,0,0,0,Zerada
+grafo4,nocaute_T,C,0,206272.98,206272.98,0,50,28260.193,Crescente
+grafo4,nocaute_V,V,0,0,0,0,0,0,Zerada
+grafo4,nocaute_V,I,1,0.48425667,1,0.48425667,0,-0.005622347,Decrescente
+grafo4,nocaute_V,T,1,0.54715439,1,0.54715439,0,-0.0073537667,Decrescente
+grafo4,nocaute_V,C,0,0.33566998,0.56837075,0,10.5,-0.004096069,Decrescente
+grafo4,normal,V,10,20.257061,31.155453,6.8972397,13.8,0.60211269,Crescente
+grafo4,normal,I,1,16.20817,27.288893,1,11.8,0.045007028,Crescente
+grafo4,normal,T,1,20.357803,36.546089,0.86457591,19.6,1.2389873,Crescente
+grafo4,normal,C,0,10.542342,15.8037,0,14.3,0.36027251,Crescente

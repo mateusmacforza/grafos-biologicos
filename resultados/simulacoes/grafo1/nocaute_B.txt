@@ -1,0 +1,2 @@
+dA/dt = -A*k1
+dB/dt = 0

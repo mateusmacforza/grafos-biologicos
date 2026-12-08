@@ -1,0 +1,3 @@
+dS/dt = -R*S*k_diff + S*r_S
+dP/dt = 0
+dR/dt = R*r_R

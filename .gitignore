@@ -1,0 +1,21 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
+
+# Variaveis de ambiente
+.env
+
+# Arquivos temporarios
+*.zip
+*.log
+.DS_Store

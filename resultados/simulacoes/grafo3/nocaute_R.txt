@@ -1,0 +1,3 @@
+dS/dt = S*r_S
+dP/dt = -P*d_P
+dR/dt = 0

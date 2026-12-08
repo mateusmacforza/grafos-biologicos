@@ -1,0 +1,7 @@
+No          Direta    Indireta   Loops     Pos     Neg      MCIB
+----------------------------------------------------------------
+A                1       0.000       2       2       1     2.000
+B                1       0.000       1       0       2     1.500
+
+Populacao mais influente: A
+Pontuacao MCIB: 2.000
